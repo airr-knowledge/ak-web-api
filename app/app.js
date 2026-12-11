@@ -143,8 +143,8 @@ ServiceAccount.getToken()
         //console.log(JSON.stringify(api_schema,null,2));
 
         // enable swagger ui
-        config.log.info(context, 'API swagger ui available at /akc/v1/api-ui');
-        app.use('/akc/v1/api-ui', swaggerUi.serve, swaggerUi.setup(api_schema));
+        config.log.info(context, 'API swagger ui available at /akc/v2/api-ui');
+        app.use('/akc/v2/api-ui', swaggerUi.serve, swaggerUi.setup(api_schema));
 
         // wrap the operations functions to catch syntax errors and such
         // we do not get a good stack trace with the middleware error handler
